@@ -57,7 +57,7 @@ jobs:
           version: v0.22.1 # renovate: datasource=github-releases depName=crane packageName=google/go-containerregistry
 
       - name: docker-config
-        uses: containerbase/internal-tools@453ab61dc2f48684340152808a57539b84961744 # v5.5.0
+        uses: containerbase/internal-tools@25008be43be8b812555f436e7de14642b8ad7a8b # v5.5.2
         with:
           command: docker-config
 
