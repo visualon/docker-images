@@ -10,6 +10,17 @@ artifacts:
       limit: 5
     includeReferrers: true
     overwrite: true
+  - source: docker.io/library/haproxy
+    destination: ghcr.io/visualon/library/haproxy
+    selector:
+      semver: '>=3.2.28'
+      # lts only (even minor versions)
+      regex:
+        pattern: ^\d+\.\d*[02468]\.\d+$
+      # keep the current 3.2 release while newer lts lines exist
+      limit: 15
+    includeReferrers: true
+    overwrite: true
   - source: docker.io/library/mariadb
     destination: ghcr.io/visualon/library/mariadb
     selector:
