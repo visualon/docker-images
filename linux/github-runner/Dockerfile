@@ -1,4 +1,4 @@
-FROM ghcr.io/visualon/buildpack:11.2.136@sha256:4dd7f95d9af7b56fc600bd2995f8ce00d0320f25f90c7a05124d23fb97f7ef89
+FROM ghcr.io/visualon/buildpack:11.2.137@sha256:5096aab8da5fde9d2a6d7bbd87db4e9fb5b9a28abde4e4e117ba67dd56496ef9
 
 LABEL maintainer="Michael Kriese <michael.kriese@visualon.de>" \
   org.opencontainers.image.authors="Michael Kriese <michael.kriese@visualon.de>" \
