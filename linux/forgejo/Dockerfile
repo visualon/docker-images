@@ -1,4 +1,4 @@
-FROM codeberg.org/forgejo-experimental/forgejo:17.0.2-rootless@sha256:39362ab93a94c0c9b8b330d2a877ddbb3f02fa8c0cba1b8d686d437b39f36a04
+FROM codeberg.org/forgejo-experimental/forgejo:17.0.3-rootless@sha256:e35dcbe7539384afe5e90c42bb2a59c03763cfd971c0e4c46691638fc9415bcd
 
 LABEL maintainer="Michael Kriese <michael.kriese@visualon.de>" \
     name="forgejo"
