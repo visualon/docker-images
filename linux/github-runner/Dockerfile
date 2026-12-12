@@ -34,7 +34,7 @@ RUN install-tool terraform 1.17.3
 RUN install-tool actions-runner v2.339.0
 
 # renovate: datasource=github-releases packageName=kubernetes/kubernetes
-RUN install-tool kubectl v1.37.3
+RUN install-tool kubectl v1.37.4
 
 # renovate: datasource=github-releases packageName=fluxcd/flux2
 RUN install-tool flux v2.10.1
