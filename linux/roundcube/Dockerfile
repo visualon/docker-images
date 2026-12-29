@@ -1,4 +1,4 @@
-FROM roundcube/roundcubemail:1.7.7-apache@sha256:c228191f719022cc6a6532d3e87ee5b4b80dbdece9d056b6723d077e03815c43
+FROM roundcube/roundcubemail:1.7.7-apache@sha256:2f8a5fc2c85fdb6601725db864b9ca90d51616f9fe6b6cab3c82c73746465730
 
 LABEL maintainer="Michael Kriese <michael.kriese@visualon.de>" \
   name="roundcube" \
