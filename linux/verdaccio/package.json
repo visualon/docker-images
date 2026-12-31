@@ -2,7 +2,7 @@
   "name": "verdaccio",
   "private": true,
   "dependencies": {
-    "verdaccio": "6.11.5",
+    "verdaccio": "6.11.6",
     "verdaccio-ldap": "6.0.0"
   },
   "packageManager": "pnpm@12.31.0",
